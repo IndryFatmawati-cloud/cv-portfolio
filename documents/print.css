@@ -1,0 +1,26 @@
+/* Buka file HTML lalu pilih Cetak > Simpan sebagai PDF. */
+@page { size: A4; margin: 19mm 21mm; }
+
+body {
+  max-width: 168mm;
+  margin: 0 auto;
+  color: #182540;
+  font: 11pt/1.5 Arial, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+header { padding-bottom: 12pt; border-bottom: 2pt solid #103f37; }
+h1 { font-size: 26pt; line-height: 1.2; letter-spacing: -.8pt; }
+h2 { color: #103f37; font-size: 14pt; margin: 15pt 0 4pt; }
+h3 { font-size: 11pt; margin: 9pt 0 1pt; }
+h1, p { margin: 0; }
+header p { margin-top: 4pt; }
+ul { padding-left: 15pt; margin: 0; }
+li { margin-top: 3pt; }
+.letter { font-size: 11.5pt; line-height: 1.6; }
+.letter main p { margin-block: 14pt; }
+
+@media screen {
+  body { padding: 5%; }
+}
+

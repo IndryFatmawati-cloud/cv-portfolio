@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" font-family="Arial, sans-serif" font-size="18" fill="#15213e">
+  <rect width="480" height="260" fill="#f2eefe"/>
+  <text x="30" y="42" font-weight="bold" font-size="22">Weekly library visits</text>
+  <polygon points="52,206 52,183 127,163 202,168 277,140 352,118 427,86 427,206" fill="#ddd0ff"/>
+  <polyline points="52,183 127,163 202,168 277,140 352,118 427,86" fill="none" stroke="#754bd1" stroke-width="5"/>
+  <circle cx="52" cy="183" r="6" fill="#754bd1"/>
+  <text x="52" y="168" text-anchor="middle">320</text>
+  <text x="52" y="233" text-anchor="middle">W1</text>
+  <circle cx="127" cy="163" r="6" fill="#754bd1"/>
+  <text x="127" y="148" text-anchor="middle">415</text>
+  <text x="127" y="233" text-anchor="middle">W2</text>
+  <circle cx="202" cy="168" r="6" fill="#754bd1"/>
+  <text x="202" y="153" text-anchor="middle">390</text>
+  <text x="202" y="233" text-anchor="middle">W3</text>
+  <circle cx="277" cy="140" r="6" fill="#754bd1"/>
+  <text x="277" y="125" text-anchor="middle">525</text>
+  <text x="277" y="233" text-anchor="middle">W4</text>
+  <circle cx="352" cy="118" r="6" fill="#754bd1"/>
+  <text x="352" y="103" text-anchor="middle">630</text>
+  <text x="352" y="233" text-anchor="middle">W5</text>
+  <circle cx="427" cy="86" r="6" fill="#754bd1"/>
+  <text x="427" y="71" text-anchor="middle">780</text>
+  <text x="427" y="233" text-anchor="middle">W6</text>
+</svg>

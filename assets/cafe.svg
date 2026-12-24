@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" font-family="Arial, sans-serif" font-size="18" fill="#15213e">
+  <rect width="480" height="260" fill="#eaf1ff"/>
+  <text x="30" y="42" font-weight="bold" font-size="22">Average orders by hour</text>
+  <rect x="33" y="157.9" height="48.1" width="38" rx="5" fill="#93b5ff"/>
+  <text x="52" y="147.9" text-anchor="middle">26</text>
+  <text x="52" y="233" text-anchor="middle">9:00</text>
+  <rect x="108" y="146.8" height="59.2" width="38" rx="5" fill="#93b5ff"/>
+  <text x="127" y="136.8" text-anchor="middle">32</text>
+  <text x="127" y="233" text-anchor="middle">10:00</text>
+  <rect x="183" y="115.35" height="90.65" width="38" rx="5" fill="#93b5ff"/>
+  <text x="202" y="105.35" text-anchor="middle">49</text>
+  <text x="202" y="233" text-anchor="middle">11:00</text>
+  <rect x="258" y="87.6" height="118.4" width="38" rx="5" fill="#2155e9"/>
+  <text x="277" y="77.6" text-anchor="middle">64</text>
+  <text x="277" y="233" text-anchor="middle">12:00</text>
+  <rect x="333" y="128.3" height="77.7" width="38" rx="5" fill="#93b5ff"/>
+  <text x="352" y="118.3" text-anchor="middle">42</text>
+  <text x="352" y="233" text-anchor="middle">13:00</text>
+  <rect x="408" y="167.15" height="38.85" width="38" rx="5" fill="#93b5ff"/>
+  <text x="427" y="157.15" text-anchor="middle">21</text>
+  <text x="427" y="233" text-anchor="middle">14:00</text>
+</svg>
